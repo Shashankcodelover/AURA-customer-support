@@ -20,3 +20,6 @@ npm-debug.log*
 
 # vercel
 .vercel
+
+# typescript incremental cache
+tsconfig.tsbuildinfo

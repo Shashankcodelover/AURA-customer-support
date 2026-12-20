@@ -1,5 +1,8 @@
 # AURA — Autonomous Unified Resolution Agent
 
+[![CI](https://github.com/Shashankcodelover/AURA-customer-support/actions/workflows/ci.yml/badge.svg)](https://github.com/Shashankcodelover/AURA-customer-support/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 This project is a Next.js frontend built for a hackathon that demonstrates a conceptual AI customer support workflow.
 
 ## Features
